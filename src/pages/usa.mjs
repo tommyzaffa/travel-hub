@@ -24,16 +24,16 @@ export default function usa(ctx) {
       ],
       stops: ['Las Vegas', 'Zion', 'Bryce Canyon', 'Page', 'Grand Canyon', 'Sedona', 'Lake Havasu', 'Las Vegas'],
       plan: [
-        ['1', 'Las Vegas', t('Arrival and a first evening on the Strip.', 'Arrivo e prima serata sulla Strip.')],
+        ['1', 'Las Vegas', t('Arrival and a first evening among the lights of the Strip.', 'Arrivo e prima serata tra le luci della Strip.')],
         ['2', 'Las Vegas → Zion · 265 km', t('Across the Nevada desert to a canyon 800 metres deep.', 'Attraverso il deserto del Nevada fino a un canyon profondo 800 metri.')],
         ['3', 'Zion → Bryce Canyon · 135 km', t('The red hoodoos of Bryce. Sunrise is worth the early start.', 'I pinnacoli rossi di Bryce. L’alba vale la sveglia presto.')],
         ['4', 'Bryce Canyon → Page · 240 km', t('Lake Powell, Horseshoe Bend and Antelope Canyon.', 'Lake Powell, Horseshoe Bend e Antelope Canyon.')],
-        ['5', 'Page → Grand Canyon · 340 km', t('On to the South Rim.', 'Verso il South Rim.')],
+        ['5', 'Page → Grand Canyon · 340 km', t('On to the South Rim, in time for the first sunset over the canyon.', 'Verso il South Rim, in tempo per il primo tramonto sul canyon.')],
         ['6', 'Grand Canyon', t('A full day in the park, with an optional helicopter flight.', 'Giornata intera nel parco, con sorvolo in elicottero facoltativo.')],
         ['7', 'Grand Canyon → Sedona · 205 km', t('Red rocks and a slower pace.', 'Rocce rosse e un ritmo più lento.')],
-        ['8', 'Sedona → Lake Havasu · 410 km', t('South-west, between sun and water.', 'Verso sud-ovest, tra sole e acqua.')],
+        ['8', 'Sedona → Lake Havasu · 410 km', t('South-west to the lake, and the London Bridge of Lake Havasu City.', 'Verso sud-ovest, fino al lago e al London Bridge di Lake Havasu City.')],
         ['9', 'Lake Havasu → Las Vegas · 245 km', t('Back to Las Vegas to close the loop.', 'Rientro a Las Vegas per chiudere l’anello.')],
-        ['10', 'Las Vegas', t('Departure.', 'Partenza.')],
+        ['10', 'Las Vegas', t('Free time until the flight home.', 'Tempo libero fino al volo di rientro.')],
       ],
     },
     {
@@ -65,10 +65,10 @@ export default function usa(ctx) {
         ['10', 'Albuquerque → Holbrook · 390 km', t('Trading posts, Petrified Forest and sunset over the Painted Desert.', 'Trading post, la Petrified Forest e il tramonto sul Painted Desert.')],
         ['11', 'Holbrook → Grand Canyon · 390 km', t('Flagstaff, Williams and the South Rim.', 'Flagstaff, Williams e il South Rim.')],
         ['12', 'Williams → Las Vegas · 352 km', t('The longest unbroken stretch of the old road, Seligman and the Hoover Dam.', 'Il tratto più lungo della vecchia strada, Seligman e la diga di Hoover.')],
-        ['13', 'Las Vegas', t('A free day.', 'Giornata libera.')],
+        ['13', 'Las Vegas', t('A free day between the Strip and the old casinos.', 'Giornata libera tra la Strip e i casinò storici.')],
         ['14', 'Las Vegas → Santa Monica', t('Calico ghost town, Barstow and the pier where Route 66 ends.', 'La città fantasma di Calico, Barstow e il molo dove finisce la Route 66.')],
-        ['15', 'Los Angeles', t('A day to explore the city.', 'Una giornata per scoprire la città.')],
-        ['16', 'Los Angeles', t('Departure.', 'Partenza.')],
+        ['15', 'Los Angeles', t('Hollywood, Beverly Hills and sunset over the ocean.', 'Hollywood, Beverly Hills e il tramonto sull’oceano.')],
+        ['16', 'Los Angeles', t('Free time until the flight home.', 'Tempo libero fino al volo di rientro.')],
       ],
     },
     {
@@ -97,9 +97,9 @@ export default function usa(ctx) {
         ['5', 'Sanibel · Captiva → Sarasota', t('Fort Myers and the shell beaches of Sanibel and Captiva.', 'Fort Myers e le spiagge di conchiglie di Sanibel e Captiva.')],
         ['6', 'Crystal River · Homosassa', t('Clear springs where the manatees spend the winter.', 'Sorgenti limpide dove i lamantini passano l’inverno.')],
         ['7', 'Crystal River → St. Augustine', t('The oldest city in the United States, founded in 1565.', 'La città più antica degli Stati Uniti, fondata nel 1565.')],
-        ['8–10', 'Orlando', t('Three days for the theme parks.', 'Tre giorni per i parchi a tema.')],
+        ['8–10', 'Orlando', t('Three days of theme parks and roller coasters.', 'Tre giorni tra parchi a tema e montagne russe.')],
         ['11', 'Cape Canaveral · Cocoa Beach', t('Kennedy Space Center, then the Atlantic.', 'Il Kennedy Space Center, poi l’Atlantico.')],
-        ['12', 'Miami', t('Back to Miami and departure.', 'Rientro a Miami e partenza.')],
+        ['12', 'Miami', t('Back to Miami for the flight home.', 'Ritorno a Miami e volo di rientro.')],
       ],
     },
     {
@@ -121,7 +121,7 @@ export default function usa(ctx) {
       ],
       stops: ['Dallas', 'Austin', 'Houston', 'Corpus Christi', 'San Antonio', 'El Paso', 'Albuquerque', 'Amarillo', 'Fort Worth', 'Dallas'],
       plan: [
-        ['1', 'Dallas', t('Arrival.', 'Arrivo.')],
+        ['1', 'Dallas', t('Arrival in Dallas and a first Texan dinner: barbecue, of course.', 'Arrivo a Dallas e prima cena texana: barbecue, naturalmente.')],
         ['2–3', 'Austin', t('The live music capital, its art and its food trucks.', 'La capitale della musica dal vivo, tra arte e food truck.')],
         ['4', 'Austin → Houston', t('Space Center Houston and the story of the Moon landings.', 'Lo Space Center Houston e la storia delle missioni sulla Luna.')],
         ['5', 'Houston → Corpus Christi', t('The Victorian streets of Galveston, then the Gulf beaches.', 'Le vie vittoriane di Galveston, poi le spiagge del Golfo.')],
@@ -131,7 +131,7 @@ export default function usa(ctx) {
         ['10–11', 'Albuquerque', t('New Mexico, its pueblos and the old Route 66.', 'Il New Mexico, i suoi pueblo e la vecchia Route 66.')],
         ['12', 'Albuquerque → Amarillo', t('Back to the Texas Panhandle and Cadillac Ranch.', 'Di nuovo nel Texas Panhandle, fino al Cadillac Ranch.')],
         ['13', 'Amarillo → Fort Worth', t('The Old West at the Stockyards: rodeo and saloons.', 'Il vecchio West agli Stockyards: rodeo e saloon.')],
-        ['14', 'Dallas', t('Departure.', 'Partenza.')],
+        ['14', 'Dallas', t('Free time until the flight home.', 'Tempo libero fino al volo di rientro.')],
       ],
     },
     {
@@ -160,7 +160,7 @@ export default function usa(ctx) {
         ['5', 'Ottawa', t('Parliament Hill, the ByWard Market and the Rideau Canal.', 'Parliament Hill, il ByWard Market e il canale Rideau.')],
         ['6', 'Ottawa → Montréal · 200 km', t('Into Québec, and into French.', 'Si entra in Québec, e nel francese.')],
         ['7', 'Montréal', t('Old Montréal, Notre-Dame Basilica and the view from Mount Royal.', 'La Vieux-Montréal, la basilica di Notre-Dame e la vista dal Mont Royal.')],
-        ['8', 'Montréal', t('Departure.', 'Partenza.')],
+        ['8', 'Montréal', t('Free time until the flight home.', 'Tempo libero fino al volo di rientro.')],
       ],
     },
   ];
@@ -201,7 +201,7 @@ export default function usa(ctx) {
       </ol>
     </details>
     <div class="itin__cta" data-r>
-      <p>${t('Want it for your group? Duration, hotels and format can all be adapted.', 'Lo volete per il vostro gruppo? Durata, hotel e formula si adattano.')}</p>
+      <p>${t('Like it? We’ll adapt it to your group.', 'Vi piace? Lo adattiamo al vostro gruppo.')}</p>
       ${btn(quote(it.name), t('Request a quote', 'Richiedi un preventivo'))}
     </div>
   </article>`
@@ -213,7 +213,7 @@ ${pageHero(ctx, {
   gate: 'C',
   kicker: t('Itineraries', 'Itinerari'),
   title: ['USA &amp; Canada'],
-  sub: t('National parks, legendary roads, coastlines and cities. Five itineraries to start from.', 'Parchi nazionali, strade leggendarie, coste e città. Cinque itinerari da cui partire.'),
+  sub: t('Red canyons, legendary roads, beaches and big cities. Five itineraries, ready to become yours.', 'Canyon rossi, strade leggendarie, spiagge e grandi città. Cinque itinerari pronti a diventare vostri.'),
   image: P.grandCanyon,
   alt: t('The Colorado River winding through the Grand Canyon', 'Il fiume Colorado che attraversa il Grand Canyon'),
   jump: [['#itineraries', t('Itineraries', 'Itinerari')], ['#canada', 'Canada'], ['#more', t('More ideas', 'Altre idee')]],
@@ -224,7 +224,7 @@ ${pageHero(ctx, {
     <header class="sec-head">
       <p class="label" data-r>${t('Itineraries', 'Itinerari')}</p>
       <h2 class="d2" data-split>${t('Five roads', 'Cinque strade')}</h2>
-      <p class="mute sec-head__aside" data-r>${t('Each one can become yours: we adapt duration, hotels and format, small group or self-drive.', 'Ognuno può diventare il vostro: adattiamo durata, hotel e formula, small group o self-drive.')}</p>
+      <p class="mute sec-head__aside" data-r>${t('Duration, hotels and format adapt to your group: by coach with a tour leader, or self-drive.', 'Durata, hotel e formula si adattano al vostro gruppo: in pullman con accompagnatore o in self-drive.')}</p>
     </header>
     <ol class="idx">
       ${itineraries

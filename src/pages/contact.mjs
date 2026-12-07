@@ -27,7 +27,7 @@ ${pageHero(ctx, {
 <section class="sec contact">
   <div class="wrap contact__grid">
     <div class="contact__form" id="form">
-      <p class="lead" data-r>${t('Destination, dates, group size and the itinerary you have in mind: that’s all we need to start.', 'Destinazione, periodo, numero di persone e l’itinerario che avete in mente: è tutto ciò che serve per partire.')}</p>
+      <p class="lead" data-r>${t('A few lines are enough: destination, dates, group size and the idea you have in mind. We’ll reply with a tailored quote.', 'Bastano poche righe: destinazione, periodo, numero di persone e l’idea che avete in mente. Vi rispondiamo con un preventivo su misura.')}</p>
       <form class="form" data-form data-endpoint="" novalidate
         data-msg-required="${t('Please fill in this field.', 'Compila questo campo.')}"
         data-msg-email="${t('Please enter a valid email address.', 'Inserisci un indirizzo email valido.')}"
@@ -59,7 +59,7 @@ ${pageHero(ctx, {
         <div class="form__done" role="status" hidden>
           <span class="form__done-ic">${ICON.plane}</span>
           <h2 class="d3">${t('Request received', 'Richiesta ricevuta')}</h2>
-          <p class="lead">${t('Thank you. We’ll get back to you shortly.', 'Grazie. Vi ricontatteremo a breve.')}</p>
+          <p class="lead">${t('Thank you! We’re on it and will be in touch shortly.', 'Grazie! Ci mettiamo subito al lavoro e vi ricontattiamo a breve.')}</p>
         </div>
         <p class="form__fail" role="alert" hidden>${t('Something went wrong. Please write to', 'Qualcosa non ha funzionato. Scriveteci a')} <a href="mailto:${COMPANY.email}">${COMPANY.email}</a></p>
       </form>

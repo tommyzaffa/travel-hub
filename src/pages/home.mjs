@@ -33,10 +33,10 @@ export default function home(ctx) {
   ];
 
   const steps = [
-    [t('Request', 'Richiesta'), t('Who’s travelling, when, and with what budget.', 'Chi viaggia, quando e con quale budget.')],
-    [t('Quote', 'Preventivo'), t('A detailed itinerary with costs and options, refined together.', 'Un itinerario dettagliato, con costi e opzioni, da rifinire insieme.')],
-    [t('Operations', 'Operativo'), t('Every service booked and confirmed. A digital travel kit for every traveller.', 'Ogni servizio prenotato e confermato. Un travel kit digitale per ogni viaggiatore.')],
-    [t('Travel assistance', 'Assistenza in viaggio'), t('Reachable for the whole trip, ready when plans change.', 'Raggiungibili per tutto il viaggio, pronti se qualcosa cambia.')],
+    [t('Request', 'Richiesta'), t('Tell us who’s travelling, when and on what budget.', 'Raccontateci chi viaggia, quando e con quale budget.')],
+    [t('Quote', 'Preventivo'), t('A tailored itinerary with clear costs, refined together.', 'Un itinerario su misura, con costi chiari, da rifinire insieme.')],
+    [t('Organisation', 'Organizzazione'), t('Every service booked and confirmed, with digital travel documents for everyone.', 'Ogni servizio prenotato e confermato, con i documenti di viaggio in digitale per tutti.')],
+    [t('Travel assistance', 'Assistenza in viaggio'), t('Always reachable, from departure to return.', 'Sempre raggiungibili, dalla partenza al ritorno.')],
   ];
 
   const svc = SERVICES(ctx);
@@ -68,7 +68,7 @@ export default function home(ctx) {
         </a>
       </div>
       <div class="hx__body" data-hero-rest>
-        <p class="hx__sub">${t('Bespoke journeys for agencies and tour operators. Designed, booked and looked after from a single hub.', 'Viaggi su misura per agenzie e tour operator. Progettati, prenotati e seguiti da un unico hub.')}</p>
+        <p class="hx__sub">${t('Bespoke journeys for agencies and tour operators. You bring the group, we take care of the rest.', 'Viaggi su misura per agenzie e tour operator. Voi portate il gruppo, al resto pensiamo noi.')}</p>
         <div class="hx__cta">
           ${btn(url('contact'), t('Request a quote', 'Richiedi un preventivo'))}
           ${btn(url('services'), t('What we do', 'Cosa facciamo'), 'ghost')}
@@ -93,14 +93,14 @@ export default function home(ctx) {
     <p class="label statement__label" data-r>${t('Professional to professional', 'Da professionisti a professionisti')}</p>
     <p class="statement__big" data-words>
       ${t(
-        `We know the roads <span class="inl">${img(P.desertRoad, { w: 480, ratio: 0.5, sizes: '160px', alt: '' })}</span> by heart, and the people <span class="inl">${img(P.cityGroup, { w: 480, ratio: 0.5, sizes: '160px', alt: '' })}</span> along them by name.`,
-        `Conosciamo le strade <span class="inl">${img(P.desertRoad, { w: 480, ratio: 0.5, sizes: '160px', alt: '' })}</span> a memoria e le persone <span class="inl">${img(P.cityGroup, { w: 480, ratio: 0.5, sizes: '160px', alt: '' })}</span> lungo il percorso per nome.`
+        `We know the roads <span class="inl">${img(P.desertRoad, { w: 480, ratio: 0.5, sizes: '160px', alt: '' })}</span> by heart and the people <span class="inl">${img(P.cityGroup, { w: 480, ratio: 0.5, sizes: '160px', alt: '' })}</span> by name. Your group is in good hands.`,
+        `Conosciamo le strade <span class="inl">${img(P.desertRoad, { w: 480, ratio: 0.5, sizes: '160px', alt: '' })}</span> a memoria e le persone <span class="inl">${img(P.cityGroup, { w: 480, ratio: 0.5, sizes: '160px', alt: '' })}</span> per nome. Il vostro gruppo è in buone mani.`
       )}
     </p>
     <ul class="pillars">
-      <li data-r>${t('Direct from local suppliers.', 'Direttamente dai fornitori locali.')}</li>
-      <li data-r>${t('Fewer intermediaries, better rates.', 'Meno intermediari, tariffe migliori.')}</li>
-      <li data-r>${t('One hub, from the first quote to the last transfer.', 'Un solo hub, dal primo preventivo all’ultimo transfer.')}</li>
+      <li data-r>${t('Suppliers we know in person, on the ground.', 'Fornitori conosciuti di persona, sul posto.')}</li>
+      <li data-r>${t('Direct rates, more margin for you.', 'Tariffe dirette, più margine per voi.')}</li>
+      <li data-r>${t('With you from the first request to the flight home.', 'Al vostro fianco dalla prima richiesta al volo di rientro.')}</li>
     </ul>
     <dl class="facts">
       <div data-r><dt class="d3">${COMPANY.since}</dt><dd>${t('Founded', 'Anno di fondazione')}</dd></div>
@@ -118,7 +118,7 @@ export default function home(ctx) {
         <p class="label board__kicker"><i class="board__ic">${ICON.plane}</i>${t('Where we take groups', 'Dove portiamo i gruppi')}</p>
         <h2 class="d2" data-split>${t('Destinations', 'Destinazioni')}</h2>
       </div>
-      <p class="board__note" data-r>${t('Any date, any group size.', 'Qualsiasi data, qualsiasi gruppo.')}</p>
+      <p class="board__note" data-r>${t('All year round, for groups of every size.', 'Tutto l’anno, per gruppi di ogni misura.')}</p>
     </header>
     <div class="board__table" role="table" aria-label="${t('Destinations', 'Destinazioni')}">
       <div class="board__row board__row--head" role="row">
@@ -146,7 +146,7 @@ export default function home(ctx) {
   <div class="wrap svx__grid">
     <div class="svx__head">
       <p class="label" data-r>${t('Gate B · What we do', 'Gate B · Cosa facciamo')}</p>
-      <h2 class="d2" data-split>${t('One Stop Shop for all your group needs', 'Un solo indirizzo per ogni esigenza del gruppo')}</h2>
+      <h2 class="d2" data-split>${t('One Stop Shop for all your group needs', 'Tutto per il vostro gruppo, in un unico posto')}</h2>
       <div data-r>${btn(url('services'), t('See what we do', 'Scopri cosa facciamo'), 'ink')}</div>
     </div>
     <ol class="svx__list">
@@ -164,8 +164,8 @@ export default function home(ctx) {
   <div class="wrap process__grid">
     <div class="process__head">
       <p class="label" data-r>${t('How we work', 'Come lavoriamo')}</p>
-      <h2 class="d2" data-split>${t('Four steps, one hub', 'Quattro passaggi, un unico riferimento')}</h2>
-      <p class="mute" data-r>${t('Your point of reference is Travel Hub, from the first request to the flight home.', 'Il vostro punto di riferimento è Travel Hub, dalla richiesta al volo di rientro.')}</p>
+      <h2 class="d2" data-split>${t('How a journey takes shape', 'Come prende forma un viaggio')}</h2>
+      <p class="mute" data-r>${t('Four steps and a single point of reference: Travel Hub.', 'Quattro passaggi e un unico punto di riferimento: Travel Hub.')}</p>
     </div>
     <ol class="process__list">
       ${steps
@@ -191,7 +191,7 @@ export default function home(ctx) {
       <h2 class="d1" data-split>USA<br>&amp; Canada</h2>
     </div>
     <div class="feature__txt" data-r>
-      <p class="lead">${t('Direct relationships with local suppliers, and roads we know first-hand. Five itineraries to start from.', 'Rapporti diretti con i fornitori locali e strade conosciute di persona. Cinque itinerari da cui partire.')}</p>
+      <p class="lead">${t('Direct relationships with local suppliers, and roads we’ve travelled ourselves. Five ready-made itineraries to shape around your group.', 'Rapporti diretti con i fornitori locali e strade percorse di persona. Cinque itinerari pronti, da cucire sul vostro gruppo.')}</p>
       ${btn(usa, t('Discover USA & Canada', 'Scopri USA & Canada'))}
     </div>
   </div>
@@ -202,7 +202,7 @@ export default function home(ctx) {
     <div class="reach__txt">
       <p class="label" data-r>Gate D · Global Reach</p>
       <h2 class="d2" data-split>${t('Other horizons', 'Altri orizzonti')}</h2>
-      <p class="lead" data-r>${t('Fjords, northern lights, Nordic capitals. And, on request, the rest of the world.', 'Fiordi, aurore boreali, capitali del Nord. E, su richiesta, il resto del mondo.')}</p>
+      <p class="lead" data-r>${t('Fjords, northern lights and Nordic capitals. And the rest of the world, whenever you ask.', 'Fiordi, aurore boreali e capitali del Nord. E il resto del mondo, quando lo chiedete.')}</p>
       <div data-r>${btn(url('global'), 'Global Reach', 'ink')}</div>
     </div>
     <div class="reach__imgs">

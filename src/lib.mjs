@@ -97,7 +97,7 @@ export function ctaBand(ctx, o = {}) {
   const { t, url } = ctx;
   const [lug, nyc, ita] = COMPANY.offices;
   const title = o.title || t('Got a group<br>in mind?', 'Avete un gruppo<br>in mente?');
-  const text = o.text || t('An idea is enough. We’ll build the journey together.', 'Basta un’idea. Il viaggio lo costruiamo insieme.');
+  const text = o.text || t('An idea is enough, even a rough one. We’ll build the journey together.', 'Basta un’idea, anche solo abbozzata. Il viaggio lo costruiamo insieme.');
   return `
 <section class="cta-band" data-theme="sign">
   <div class="wrap cta-band__grid">

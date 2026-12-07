@@ -5,10 +5,10 @@ export default function global(ctx) {
   const { t, url } = ctx;
 
   const nordics = [
-    { img: P.norway, title: t('Norway', 'Norvegia'), text: t('Fjord cruises, the Bergen railway and the Lofoten islands.', 'Crociere nei fiordi, la ferrovia di Bergen e le isole Lofoten.'), alt: t('A red wooden house on a Norwegian fjord', 'Una casa di legno rossa su un fiordo norvegese'), r: 0.8 },
+    { img: P.norway, title: t('Norway', 'Norvegia'), text: t('Cruises through the fjords, the Bergen railway and the red cabins of the Lofoten.', 'Crociere tra i fiordi, la ferrovia di Bergen e le casette rosse delle Lofoten.'), alt: t('A red wooden house on a Norwegian fjord', 'Una casa di legno rossa su un fiordo norvegese'), r: 0.8 },
     { img: P.iceland, title: t('Iceland', 'Islanda'), text: t('Waterfalls, glaciers and black beaches along the Ring Road.', 'Cascate, ghiacciai e spiagge nere lungo la Ring Road.'), alt: t('Mount Vestrahorn reflected on a black sand beach', 'Il monte Vestrahorn riflesso sulla sabbia nera'), r: 1.1 },
-    { img: P.aurora, title: t('Finnish Lapland', 'Lapponia finlandese'), text: t('Northern lights, husky safaris and winter stays among the snow.', 'Aurore boreali, safari con gli husky e soggiorni invernali tra la neve.'), alt: t('Northern lights over snowy trees', 'Aurora boreale sugli alberi innevati'), r: 1.1 },
-    { img: P.stockholm, title: t('Sweden & Denmark', 'Svezia e Danimarca'), text: t('Stockholm, Copenhagen and the archipelagos, easy to combine in one trip.', 'Stoccolma, Copenaghen e gli arcipelaghi, facili da combinare in un solo viaggio.'), alt: t('Stockholm old town seen from the water', 'Gamla Stan, Stoccolma, vista dall’acqua'), r: 0.8 },
+    { img: P.aurora, title: t('Finnish Lapland', 'Lapponia finlandese'), text: t('Northern lights, husky sleds and nights in the silence of the snow.', 'Aurore boreali, slitte trainate dagli husky e notti nel silenzio della neve.'), alt: t('Northern lights over snowy trees', 'Aurora boreale sugli alberi innevati'), r: 1.1 },
+    { img: P.stockholm, title: t('Sweden & Denmark', 'Svezia e Danimarca'), text: t('Stockholm, Copenhagen and the archipelagos: two capitals on the water, one journey.', 'Stoccolma, Copenaghen e gli arcipelaghi: due capitali sull’acqua, un solo viaggio.'), alt: t('Stockholm old town seen from the water', 'Gamla Stan, Stoccolma, vista dall’acqua'), r: 0.8 },
   ];
 
   const body = `
@@ -16,7 +16,7 @@ ${pageHero(ctx, {
   gate: 'D',
   kicker: t('Worldwide', 'Nel mondo'),
   title: ['Global Reach'],
-  sub: t('The same care, other horizons: the Nordics and, on request, the rest of the world.', 'La stessa cura, altri orizzonti: i Paesi nordici e, su richiesta, il resto del mondo.'),
+  sub: t('From the Nordic fjords to anywhere you have in mind.', 'Dai fiordi del Nord a qualunque meta abbiate in mente.'),
   image: P.lofoten,
   alt: t('Red fishermen’s cabins below a granite peak in the Lofoten islands', 'Capanne rosse dei pescatori sotto un picco di granito alle Lofoten'),
   jump: [['#nordics', t('The Nordics', 'Paesi nordici')], ['#on-request', t('On request', 'Su richiesta')]],
@@ -27,7 +27,7 @@ ${pageHero(ctx, {
     <header class="sec-head">
       <p class="label" data-r>${t('Northern Europe', 'Nord Europa')}</p>
       <h2 class="d2" data-split>${t('The Nordics', 'I Paesi nordici')}</h2>
-      <p class="mute sec-head__aside" data-r>${t('Fjords in summer, northern lights in winter: a region that works all year round for groups.', 'Fiordi d’estate, aurore boreali d’inverno: una regione che funziona tutto l’anno per i gruppi.')}</p>
+      <p class="mute sec-head__aside" data-r>${t('Fjords in summer, northern lights in winter: the North surprises groups in every season.', 'Fiordi d’estate, aurore boreali d’inverno: il Nord sorprende i gruppi in ogni stagione.')}</p>
     </header>
     <div class="nord">
       ${nordics
@@ -49,7 +49,7 @@ ${pageHero(ctx, {
     <p class="label" data-r>${t('On request', 'Su richiesta')}</p>
     <h2 class="d1" data-split>${t('Somewhere<br>else in mind?', 'Un’altra<br>meta in mente?')}</h2>
     <div class="request__txt" data-r>
-      <p class="lead">${t('Not on this page? Ask anyway.', 'Non è in questa pagina? Chiedetecela comunque.')}</p>
+      <p class="lead">${t('We’ll design it with the same care, wherever it is.', 'La progettiamo con la stessa cura, ovunque sia.')}</p>
       ${btn(url('contact'), t('Request a quote', 'Richiedi un preventivo'))}
     </div>
   </div>
