@@ -32,7 +32,7 @@ La home EN reindirizza a `/it/` i browser in italiano alla prima visita; la scel
 
 ## Prima della messa online
 
-- Form contatti: impostare `data-endpoint` in `src/pages/contact.mjs` (es. Formspree o un endpoint Digitam). Finché è vuoto, il form mostra la conferma ma non invia nulla.
+- Form contatti: impostare `FORM_ENDPOINT` in `src/data.mjs` con l'endpoint Formspree (`https://formspree.io/f/<id>`). Destinatario: sales@travel-hub.biz, impostato come target email del form nella dashboard Formspree. Finché è vuoto, il form mostra la conferma ma non invia nulla. Il campo `email` diventa il Reply-To, `subject` l'oggetto della mail, `_gotcha` è l'honeypot antispam.
 - Impostare `DEMO = false` in `src/data.mjs` per togliere il `noindex` e attivare `robots.txt`/sitemap.
 - Logo: è ricalcato dall'immagine del cliente. Se arriva il file vettoriale originale (.svg/.ai/.eps), sostituire i tracciati in `src/logo.mjs`.
 - Itinerari: Route 66 dal vecchio sito; Florida e Texas dagli itinerari Travel Hub su Evaneos; Canada dell'Est scritto da noi, da far validare.

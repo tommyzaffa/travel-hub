@@ -3,6 +3,9 @@
 
 export const SITE_URL = 'https://www.travel-hub.biz'; // production domain (used for canonical / hreflang / sitemap)
 export const DEMO = true; // true = noindex (preview on GitHub Pages)
+// Contact form endpoint (Formspree: https://formspree.io/f/<id>). Empty = demo mode: shows the confirmation, sends nothing.
+// The recipient (sales@travel-hub.biz) is set as the form's target email in the Formspree dashboard.
+export const FORM_ENDPOINT = '';
 
 export const COMPANY = {
   legal: 'Travel-Hub Sagl',

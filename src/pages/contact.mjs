@@ -1,4 +1,4 @@
-import { P, COMPANY } from '../data.mjs';
+import { P, COMPANY, FORM_ENDPOINT } from '../data.mjs';
 import { imgUrl, ICON, clock, telHref, pageHero } from '../lib.mjs';
 
 export default function contact(ctx) {
@@ -28,7 +28,7 @@ ${pageHero(ctx, {
   <div class="wrap contact__grid">
     <div class="contact__form" id="form">
       <p class="lead" data-r>${t('A few lines are enough: destination, dates, group size and the idea you have in mind. We’ll reply with a tailored quote.', 'Bastano poche righe: destinazione, periodo, numero di persone e l’idea che avete in mente. Vi rispondiamo con un preventivo su misura.')}</p>
-      <form class="form" data-form data-endpoint="" novalidate
+      <form class="form" data-form data-endpoint="${FORM_ENDPOINT}" novalidate
         data-msg-required="${t('Please fill in this field.', 'Compila questo campo.')}"
         data-msg-email="${t('Please enter a valid email address.', 'Inserisci un indirizzo email valido.')}"
         data-msg-consent="${t('Please confirm to continue.', 'Conferma per continuare.')}"
@@ -52,6 +52,8 @@ ${pageHero(ctx, {
           <label class="f f--full"><span class="f__l">${t('Tell us about the itinerary you have in mind', 'Raccontateci l’itinerario che avete in mente')} <i aria-hidden="true">*</i></span><textarea name="message" rows="5" required placeholder="${t('Stops, duration, hotel category, special requests…', 'Tappe, durata, categoria degli hotel, richieste particolari…')}"></textarea><span class="f__err" aria-live="polite"></span></label>
         </div>
         <label class="check"><input type="checkbox" name="consent" required><span class="check__box" aria-hidden="true"></span><span>${t('I agree that Travel Hub may use these details to reply to my request.', 'Acconsento all’uso di questi dati da parte di Travel Hub per rispondere alla mia richiesta.')}</span><span class="f__err" aria-live="polite"></span></label>
+        <input type="hidden" name="subject" value="${t('Quote request from the website (EN)', 'Richiesta di preventivo dal sito (IT)')}">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="form__foot">
           <button class="btn btn--sign" type="submit"><span>${t('Send request', 'Invia richiesta')}</span><i class="btn__ic">${ICON.arrow}</i></button>
           <p class="mute form__alt">${t('Prefer email?', 'Preferite l’email?')} <a href="mailto:${COMPANY.email}">${COMPANY.email}</a></p>
