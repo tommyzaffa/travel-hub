@@ -50,4 +50,34 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.travel-hub.biz/contact/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.travel-hub.biz/it/contatti/"/>
   </url>
+  <url>
+    <loc>https://www.travel-hub.biz/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.travel-hub.biz/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.travel-hub.biz/it/privacy/"/>
+  </url>
+  <url>
+    <loc>https://www.travel-hub.biz/it/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.travel-hub.biz/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.travel-hub.biz/it/privacy/"/>
+  </url>
+  <url>
+    <loc>https://www.travel-hub.biz/cookies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.travel-hub.biz/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.travel-hub.biz/it/cookie/"/>
+  </url>
+  <url>
+    <loc>https://www.travel-hub.biz/it/cookie/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.travel-hub.biz/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.travel-hub.biz/it/cookie/"/>
+  </url>
+  <url>
+    <loc>https://www.travel-hub.biz/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.travel-hub.biz/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.travel-hub.biz/it/condizioni/"/>
+  </url>
+  <url>
+    <loc>https://www.travel-hub.biz/it/condizioni/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.travel-hub.biz/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.travel-hub.biz/it/condizioni/"/>
+  </url>
 </urlset>

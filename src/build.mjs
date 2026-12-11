@@ -10,10 +10,11 @@ import services from './pages/services.mjs';
 import usa from './pages/usa.mjs';
 import global from './pages/global.mjs';
 import contact from './pages/contact.mjs';
+import { privacy, cookies, terms } from './pages/legal.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'docs');
-const RENDER = { home, services, usa, global, contact };
+const RENDER = { home, services, usa, global, contact, privacy, cookies, terms };
 
 if (existsSync(OUT)) rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
@@ -80,6 +81,7 @@ writeFileSync(
 - [USA & Canada](${SITE_URL}/usa-canada/): sample itineraries (Great Parks of the West, 10 days; Historic Route 66, 16 days; Florida, 12 days; Texas: The Lone Star Trail, 14 days; Eastern Canada: Toronto, Ottawa, Montréal, 8 days) and more ideas
 - [Global Reach](${SITE_URL}/global-reach/): the Nordics and destinations on request
 - [Contact](${SITE_URL}/contact/): quote request form and offices
+- [Privacy](${SITE_URL}/privacy/), [Cookies](${SITE_URL}/cookies/), [Terms of use](${SITE_URL}/terms/)
 - Italian version: ${SITE_URL}/it/
 `
 );

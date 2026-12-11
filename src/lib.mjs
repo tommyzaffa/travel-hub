@@ -192,6 +192,7 @@ function footer(ctx) {
       <span>© ${COMPANY.since}–${new Date().getFullYear()} ${COMPANY.legal}</span>
       <span>${t('UID', 'IDI')} ${COMPANY.uid}</span>
       <span>IATA ${COMPANY.iata}</span>
+      <span class="ftr__links"><a href="${url('privacy')}">Privacy</a> · <a href="${url('cookies')}">${t('Cookies', 'Cookie')}</a> · <a href="${url('terms')}">${t('Terms of use', 'Condizioni d’uso')}</a></span>
       <span class="ftr__lang"><a href="${url(ctx.key, 'en')}" data-lang="en">English</a> · <a href="${url(ctx.key, 'it')}" data-lang="it">Italiano</a></span>
       <span class="ftr__credit">${t('Website by', 'Sito di')} <a href="https://digitam.ch" target="_blank" rel="noopener">Digitam</a></span>
     </div>

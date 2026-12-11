@@ -54,6 +54,9 @@ export const PAGES = {
   usa: { en: 'usa-canada/', it: 'it/usa-canada/' },
   global: { en: 'global-reach/', it: 'it/global-reach/' },
   contact: { en: 'contact/', it: 'it/contatti/' },
+  privacy: { en: 'privacy/', it: 'it/privacy/' },
+  cookies: { en: 'cookies/', it: 'it/cookie/' },
+  terms: { en: 'terms/', it: 'it/condizioni/' },
 };
 
 export const NAV = [
