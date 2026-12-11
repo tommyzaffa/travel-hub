@@ -233,7 +233,7 @@ export function terms(ctx) {
     ],
     ['Dati personali', `Il trattamento dei dati personali è descritto nell’${priv}.`],
     ['Modifiche', 'Possiamo aggiornare queste condizioni. La data dell’ultima modifica è indicata in alto.'],
-    ['Legge applicabile e foro', `Queste condizioni sono regolate dal diritto svizzero. Il foro competente è quello della sede di ${COMPANY.legal}, salvo diverse norme imperative.`],
+    ['Legge applicabile e foro', `Queste condizioni sono regolate dal diritto svizzero. Foro competente è Lugano, salvo diverse norme imperative.`],
   ];
   const en = [
     ['Who runs the site', `${addr}. UID ${COMPANY.uid}. Email ${MAIL}.`],
@@ -254,7 +254,7 @@ export function terms(ctx) {
     ],
     ['Personal data', `How we handle personal data is described in the ${priv}.`],
     ['Changes', 'We may update these terms. The date of the latest change is shown at the top.'],
-    ['Governing law and jurisdiction', `These terms are governed by Swiss law. The place of jurisdiction is the registered office of ${COMPANY.legal}, unless mandatory law provides otherwise.`],
+    ['Governing law and jurisdiction', `These terms are governed by Swiss law. The place of jurisdiction is Lugano, Switzerland, unless mandatory law provides otherwise.`],
   ];
   return page(ctx, {
     kicker: t('Terms of use', 'Condizioni d’uso'),
